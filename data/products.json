@@ -1,0 +1,26 @@
+[
+  {
+    "code": "HSP",
+    "name": "Hospital Consumables",
+    "description": "Routine supply categories for clinics, hospitals, and care facilities.",
+    "items": ["Syringes and needles", "Dressing materials", "Disposable gloves", "Patient-care consumables"]
+  },
+  {
+    "code": "SUR",
+    "name": "Surgical Instruments",
+    "description": "Catalogue families for theatre and procedure-room requirements.",
+    "items": ["Forceps and clamps", "Scissors and holders", "Sterilization accessories", "Procedure kits"]
+  },
+  {
+    "code": "ORT",
+    "name": "Orthopedic Supports",
+    "description": "Support products for rehabilitation, mobility, and patient recovery.",
+    "items": ["Knee and ankle supports", "Shoulder immobilizers", "Back supports", "Walking aids"]
+  },
+  {
+    "code": "EQP",
+    "name": "Equipment",
+    "description": "Inquiry-led medical equipment categories that require specification review.",
+    "items": ["Patient monitors", "Infusion pumps", "OT lights", "Pulse oximeters"]
+  }
+]
